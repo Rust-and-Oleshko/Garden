@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#7A7A6E"
+    tools:context=".Profile">
+
+    <!-- Верхняя панель: Профиль -->
+<com.google.android.material.card.MaterialCardView
+android:id="@+id/profile_card"
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="60dp"
+app:cardCornerRadius="12dp"
+app:cardBackgroundColor="#9B9B8A"
+app:cardElevation="2dp"
+app:layout_constraintTop_toTopOf="parent"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Кнопка "Главная" -->
+    <Button
+        android:id="@+id/button_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="none"
+        android:text="< Главная"
+        android:textColor="#CCCE95"
+        android:textSize="14sp"
+        android:fontFamily="@font/anonymous_pro"
+        android:layout_gravity="start"
+        android:padding="0dp"
+        android:minHeight="0dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Аватар + ID + Email -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/avatar"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/profile"
+            android:contentDescription="Аватар" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="16dp">
+
+            <TextView
+                android:id="@+id/user_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="id 43624320120"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:fontFamily="@font/anonymous_pro" />
+
+            <TextView
+                android:id="@+id/email"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="e-mail: fwdsid@gmail.ru"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Телефон -->
+    <TextView
+        android:id="@+id/phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Телефон: +7******0320"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:fontFamily="@font/anonymous_pro"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Адрес -->
+    <TextView
+        android:id="@+id/address"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Адрес: г. Новокузнецк, ул. Сеченова, 18, кв. 50"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:fontFamily="@font/anonymous_pro"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Кнопка "Заказы" -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_orders"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Заказы"
+        android:textColor="#55563C"
+        android:textSize="18sp"
+        android:fontFamily="@font/anonymous_pro"
+        android:backgroundTint="#DAD88F"
+        app:cornerRadius="8dp"
+        android:layout_marginBottom="16dp" />
+
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
+    <!-- Нижняя панель: Информация -->
+<com.google.android.material.card.MaterialCardView
+android:id="@+id/info_card"
+android:layout_width="0dp"
+android:layout_height="0dp"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="8dp"
+android:layout_marginBottom="16dp"
+app:cardCornerRadius="12dp"
+app:cardBackgroundColor="#9B9B8A"
+app:cardElevation="2dp"
+app:layout_constraintTop_toBottomOf="@id/profile_card"
+app:layout_constraintBottom_toBottomOf="parent"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Логотип -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/gadenia"
+        android:contentDescription="Логотип Gardenia"
+        android:layout_gravity="start"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Юридическая информация -->
+    <TextView
+        android:id="@+id/legal_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ИП ГАЙНЦЕВА КАРПОВА\nЮридический адрес: 123456, Новокузнецк, ул. Метёлкина, 17\nИНН: 012345678910\nПАО Сбербанк: 2202205004011723"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:fontFamily="@font/anonymous_pro"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Ссылки -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/privacy_policy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Политика конфиденциальности"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground" />
+
+            <TextView
+                android:id="@+id/public_offer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Публичная оферта"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground" />
+
+            <TextView
+                android:id="@+id/reviews"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Отзывы"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground" />
+
+            <TextView
+                android:id="@+id/promotions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Акции и скидки в приложении"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <ImageView
+                android:id="@+id/telegram"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/tg"
+                android:contentDescription="Telegram"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/marketplace"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/macet"
+                android:contentDescription="Marketplace"
+                android:layout_marginBottom="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>

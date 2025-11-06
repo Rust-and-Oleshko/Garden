@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#7A7A6E">
+
+    <!-- Верхняя часть: Слайдер изображений -->
+<com.google.android.material.card.MaterialCardView
+android:id="@+id/image_slider_card"
+android:layout_width="0dp"
+android:layout_height="200dp"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="60dp"
+app:cardCornerRadius="12dp"
+app:cardBackgroundColor="#9B9B8A"
+app:cardElevation="2dp"
+app:layout_constraintTop_toTopOf="parent"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:padding="8dp">
+
+    <!-- Изображение 1 -->
+    <ImageView
+        android:id="@+id/image1"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/pink_bear"
+        android:scaleType="centerCrop"
+        android:contentDescription="Мишка с сердцем" />
+
+    <!-- Изображение 2 -->
+    <ImageView
+        android:id="@+id/image2"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/heart_box"
+        android:scaleType="centerCrop"
+        android:contentDescription="Коробка с сердцами" />
+
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
+    <!-- Кнопка "Вернуться" -->
+<Button
+android:id="@+id/button_back"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:background="none"
+android:text="← Вернуться"
+android:textColor="#CCCE95"
+android:textSize="14sp"
+android:fontFamily="@font/anonymous_pro"
+android:layout_marginStart="16dp"
+android:layout_marginTop="20dp"
+app:layout_constraintTop_toTopOf="parent"
+app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Название товара -->
+<TextView
+android:id="@+id/product_title"
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="16dp"
+android:text="Шары “С днем рождения, Доченька!”"
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:fontFamily="@font/anonymous_pro"
+app:layout_constraintTop_toBottomOf="@id/image_slider_card"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Состав -->
+<TextView
+android:id="@+id/product_description"
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="8dp"
+android:text="Состав:\n• 9 шаров в виде сердца, розовый\n• 9 шаров стандарт, белый\n• 1 большой шар с надписью"
+android:textColor="#FFFFFF"
+android:textSize="14sp"
+android:fontFamily="@font/anonymous_pro"
+app:layout_constraintTop_toBottomOf="@id/product_title"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Кнопка "Редактировать набор" -->
+<com.google.android.material.button.MaterialButton
+android:id="@+id/button_edit"
+style="@style/Widget.Material3.Button.TextButton"
+android:layout_width="0dp"
+android:layout_height="48dp"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="16dp"
+android:text="Редактировать набор"
+android:textColor="#55563C"
+android:textSize="16sp"
+android:fontFamily="@font/anonymous_pro"
+android:backgroundTint="#DAD88F"
+app:cornerRadius="8dp"
+app:layout_constraintTop_toBottomOf="@id/product_description"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Цена -->
+<TextView
+android:id="@+id/product_price"
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="24dp"
+android:text="5000 р."
+android:textColor="#FFFFFF"
+android:textSize="24sp"
+android:fontFamily="@font/anonymous_pro"
+app:layout_constraintTop_toBottomOf="@id/button_edit"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Кнопка "Заказать" -->
+<com.google.android.material.button.MaterialButton
+android:id="@+id/button_order"
+android:layout_width="0dp"
+android:layout_height="56dp"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="16dp"
+android:text="Заказать"
+android:textColor="#FFFFFF"
+android:textSize="18sp"
+android:fontFamily="@font/anonymous_pro"
+android:backgroundTint="#FF6B6B"
+    app:cornerRadius="12dp"
+    app:layout_constraintTop_toBottomOf="@id/product_price"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Нижняя панель: Информация -->
+<com.google.android.material.card.MaterialCardView
+android:id="@+id/info_card"
+android:layout_width="0dp"
+android:layout_height="wrap_content"
+android:layout_marginStart="16dp"
+android:layout_marginEnd="16dp"
+android:layout_marginTop="24dp"
+android:layout_marginBottom="16dp"
+app:cardCornerRadius="12dp"
+app:cardBackgroundColor="#9B9B8A"
+app:cardElevation="2dp"
+app:layout_constraintTop_toBottomOf="@id/button_order"
+app:layout_constraintBottom_toBottomOf="parent"
+app:layout_constraintStart_toStartOf="parent"
+app:layout_constraintEnd_toEndOf="parent">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Логотип -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/gadenia"
+        android:contentDescription="Логотип Gardenia"
+        android:layout_gravity="start"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Юридическая информация -->
+    <TextView
+        android:id="@+id/legal_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ИП ГАЙНЦЕВА КАРПОВА\nЮридический адрес: 123456, Новокузнецк, ул. Метёлкина, 17\nИНН: 012345678910\nПАО Сбербанк: 2202205004011723"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:fontFamily="@font/anonymous_pro"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Ссылки -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/privacy_policy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Политика конфиденциальности"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground" />
+
+            <TextView
+                android:id="@+id/public_offer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Публичная оферта"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground" />
+
+            <TextView
+                android:id="@+id/reviews"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Отзывы"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground" />
+
+            <TextView
+                android:id="@+id/promotions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Акции и скидки в приложении"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:fontFamily="@font/anonymous_pro"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="end">
+
+            <ImageView
+                android:id="@+id/telegram"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/tg"
+                android:contentDescription="Telegram"
+                android:layout_marginBottom="8dp" />
+
+            <ImageView
+                android:id="@+id/marketplace"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/macet"
+                android:contentDescription="Marketplace"
+                android:layout_marginBottom="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
